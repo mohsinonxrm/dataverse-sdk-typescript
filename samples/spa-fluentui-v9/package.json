@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@azure/msal-browser": "^5.29.1",
-    "@fluentui/react-components": "^9.75.2",
-    "@fluentui/react-icons": "^2.0.346",
+    "@fluentui/react-components": "^9.75.3",
+    "@fluentui/react-icons": "^2.0.347",
     "@mohsinonxrm/dataverse-sdk-actions": "workspace:*",
     "@mohsinonxrm/dataverse-sdk-auth-msal-browser": "workspace:*",
     "@mohsinonxrm/dataverse-sdk-batch": "workspace:*",
@@ -28,10 +28,10 @@
     "@mohsinonxrm/dataverse-sdk-metadata": "workspace:*",
     "@mohsinonxrm/dataverse-sdk-xrm": "workspace:*",
     "jsonc-parser": "^3.3.1",
-    "monaco-editor": "^0.57.0",
+    "monaco-editor": "^0.58.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.5"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@mohsinonxrm/dataverse-sdk-testing": "workspace:*",
