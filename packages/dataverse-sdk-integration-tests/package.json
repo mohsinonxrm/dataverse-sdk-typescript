@@ -36,12 +36,12 @@
     "@mohsinonxrm/dataverse-sdk-generator": "workspace:*",
     "@opentelemetry/api": "^1.9.0",
     "@opentelemetry/api-logs": "^0.223.0",
-    "@opentelemetry/context-async-hooks": "^2.12.1",
-    "@opentelemetry/core": "^2.12.1",
-    "@opentelemetry/sdk-logs": "^3.1.1",
+    "@opentelemetry/context-async-hooks": "^2.12.2",
+    "@opentelemetry/core": "^2.12.2",
+    "@opentelemetry/sdk-logs": "^3.2.0",
     "@opentelemetry/sdk-trace-base": "^2.10.0",
-    "@types/xrm": "^9.0.97",
-    "eslint": "^10.15.0",
+    "@types/xrm": "^9.0.99",
+    "eslint": "^10.17.0",
     "typescript": "^5.9.3",
     "vitest": "^4.1.11"
   }
